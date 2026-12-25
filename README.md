@@ -36,7 +36,6 @@ The platform combines web scraping, ETL pipelines, a PostgreSQL data warehouse (
 | `Computer vision/` | Video detection |
 | `dashboard/` | Power BI dashboards |
 | `data/` | Datasets |
-| `docs/` | Reports and screenshots |
 | `etl/` | ETL pipelines |
 | `machine learning/` | Models |
 | `web scraping/` | Data collection |

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_kJPUUAQuEfGuPvlaMWnJmQ" name="padell_data_csv" dataPackage="_kJPUUQQuEfGuPvlaMWnJmQ" Server="Localhost 127.0.0.1" FilePath="C:/Users/PC-ThinkPad/Desktop/4eme bi/Sports/padel - padel.csv.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_kJPUUQQuEfGuPvlaMWnJmQ" name="default" dataManager="_kJPUUAQuEfGuPvlaMWnJmQ">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_kJPUUgQuEfGuPvlaMWnJmQ" id="_fF9AoAQuEfGuPvlaMWnJmQ" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUUwQuEfGuPvlaMWnJmQ" label="player_name" length="28" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUVAQuEfGuPvlaMWnJmQ" label="ranking" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUVQQuEfGuPvlaMWnJmQ" label="points" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUVgQuEfGuPvlaMWnJmQ" label="prtenaire" length="28" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUVwQuEfGuPvlaMWnJmQ" label="court_position" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUWAQuEfGuPvlaMWnJmQ" label="birth_place" length="24" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUWQQuEfGuPvlaMWnJmQ" label="birth_date" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUWgQuEfGuPvlaMWnJmQ" label="height" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUWwQuEfGuPvlaMWnJmQ" label="residence" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUXAQuEfGuPvlaMWnJmQ" label="circuit" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUXQQuEfGuPvlaMWnJmQ" label="played_match" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUXgQuEfGuPvlaMWnJmQ" label="won_match" length="3" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUXwQuEfGuPvlaMWnJmQ" label="victory_rate" length="18" precision="17" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUYAQuEfGuPvlaMWnJmQ" label="consecuitive_vectories" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUYQQuEfGuPvlaMWnJmQ" label="_020_played_matchs" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJPUYgQuEfGuPvlaMWnJmQ" label="_020_won_match" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7YAQuEfGuPvlaMWnJmQ" label="_020_lost_match" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7YQQuEfGuPvlaMWnJmQ" label="_020_victory_rate" length="19" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7YgQuEfGuPvlaMWnJmQ" label="_020_postponed_tournements" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7YwQuEfGuPvlaMWnJmQ" label="_020_disputed_finals" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ZAQuEfGuPvlaMWnJmQ" label="matches_played_2019" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ZQQuEfGuPvlaMWnJmQ" label="matches_won_2019" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ZgQuEfGuPvlaMWnJmQ" label="matches_lost_2019" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ZwQuEfGuPvlaMWnJmQ" label="win_rate_2019" length="18" precision="17" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7aAQuEfGuPvlaMWnJmQ" label="titles_won_2019" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7aQQuEfGuPvlaMWnJmQ" label="finals_played_2019" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7agQuEfGuPvlaMWnJmQ" label="matches_played_2018" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7awQuEfGuPvlaMWnJmQ" label="matches_won_2018" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7bAQuEfGuPvlaMWnJmQ" label="matches_lost_2018" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7bQQuEfGuPvlaMWnJmQ" label="win_rate_2018" length="18" precision="17" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7bgQuEfGuPvlaMWnJmQ" label="titles_won_2018" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7bwQuEfGuPvlaMWnJmQ" label="finals_played_2018" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7cAQuEfGuPvlaMWnJmQ" label="matches_played_2017" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7cQQuEfGuPvlaMWnJmQ" label="matches_won_2017" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7cgQuEfGuPvlaMWnJmQ" label="matches_lost_2017" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7cwQuEfGuPvlaMWnJmQ" label="win_rate_2017" length="18" precision="17" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7dAQuEfGuPvlaMWnJmQ" label="titles_won_2017" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7dQQuEfGuPvlaMWnJmQ" label="finals_played_2017" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7dgQuEfGuPvlaMWnJmQ" label="matches_played_2016" length="4" precision="2" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7dwQuEfGuPvlaMWnJmQ" label="matches_won_2016" length="4" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7eAQuEfGuPvlaMWnJmQ" label="matches_lost_2016" length="4" precision="3" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7eQQuEfGuPvlaMWnJmQ" label="win_rate_2016" length="18" precision="17" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7egQuEfGuPvlaMWnJmQ" label="titles_won_2016" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ewQuEfGuPvlaMWnJmQ" label="finals_played_2016" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7fAQuEfGuPvlaMWnJmQ" label="matches_played_2015" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7fQQuEfGuPvlaMWnJmQ" label="matches_won_2015" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7fgQuEfGuPvlaMWnJmQ" label="matches_lost_2015" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7fwQuEfGuPvlaMWnJmQ" label="win_rate_2015" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7gAQuEfGuPvlaMWnJmQ" label="titles_won_2015" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7gQQuEfGuPvlaMWnJmQ" label="finals_played_2015" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7ggQuEfGuPvlaMWnJmQ" label="matches_played_2014" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7gwQuEfGuPvlaMWnJmQ" label="matches_won_2014" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7hAQuEfGuPvlaMWnJmQ" label="matches_lost_2014" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7hQQuEfGuPvlaMWnJmQ" label="win_rate_2014" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7hgQuEfGuPvlaMWnJmQ" label="titles_won_2014" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7hwQuEfGuPvlaMWnJmQ" label="finals_played_2014" length="1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7iAQuEfGuPvlaMWnJmQ" label="matches_played_2013" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7iQQuEfGuPvlaMWnJmQ" label="matches_won_2013" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7igQuEfGuPvlaMWnJmQ" label="matches_lost_2013" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7iwQuEfGuPvlaMWnJmQ" label="win_rate_2013" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7jAQuEfGuPvlaMWnJmQ" label="titles_won_2013" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7jQQuEfGuPvlaMWnJmQ" label="finals_played_2013" length="2" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7jgQuEfGuPvlaMWnJmQ" label="circuit1" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7jwQuEfGuPvlaMWnJmQ" label="age" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_kJP7kAQuEfGuPvlaMWnJmQ" label="experience" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

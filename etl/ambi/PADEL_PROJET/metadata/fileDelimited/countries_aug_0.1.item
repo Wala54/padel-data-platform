@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_Jmc2IPo-EfCtk8kOsGpqCg" name="countries_aug" dataPackage="_Jmc2Ifo-EfCtk8kOsGpqCg" Server="Localhost 127.0.0.1" FilePath="C:/Users/PC-ThinkPad/Desktop/4eme bi/Sports/countries_aug.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_Jmc2Ifo-EfCtk8kOsGpqCg" name="default" dataManager="_Jmc2IPo-EfCtk8kOsGpqCg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_Jmc2Ivo-EfCtk8kOsGpqCg" id="_GV_yAPo-EfCtk8kOsGpqCg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jmc2I_o-EfCtk8kOsGpqCg" label="Country" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jmc2JPo-EfCtk8kOsGpqCg" label="Player1_Count" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jmc2Jfo-EfCtk8kOsGpqCg" label="Player2_Count" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_Jmc2Jvo-EfCtk8kOsGpqCg" label="Total_Players" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

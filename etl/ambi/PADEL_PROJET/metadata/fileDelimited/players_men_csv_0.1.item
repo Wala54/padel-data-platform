@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_t1F-8foEEfCtk8kOsGpqCg" name="players_men_csv" id="_t1F-8PoEEfCtk8kOsGpqCg" dataPackage="_t1F-8voEEfCtk8kOsGpqCg" Server="Localhost 127.0.0.1" FilePath="C:/Users/PC-ThinkPad/Desktop/4eme bi/Sports/men-Players1.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_t1F-8voEEfCtk8kOsGpqCg" name="default" dataManager="_t1F-8foEEfCtk8kOsGpqCg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_t1F-8_oEEfCtk8kOsGpqCg" id="_ZDzhUPoEEfCtk8kOsGpqCg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_t1F-9PoEEfCtk8kOsGpqCg" label="Name" length="26" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_t1F-9foEEfCtk8kOsGpqCg" label="Points" length="5" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_t1F-9voEEfCtk8kOsGpqCg" label="Position" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_t1F-9_oEEfCtk8kOsGpqCg" label="Move" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_t1F--PoEEfCtk8kOsGpqCg" label="Country" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

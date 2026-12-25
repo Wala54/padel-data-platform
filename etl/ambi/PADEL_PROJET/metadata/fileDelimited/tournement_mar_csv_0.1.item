@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_san18PoNEfCtk8kOsGpqCg" name="tournement_mar_csv" dataPackage="_san18foNEfCtk8kOsGpqCg" Server="Localhost 127.0.0.1" FilePath="C:/Users/PC-ThinkPad/Desktop/4eme bi/Sports/Tournament-mar_Extracted.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_san18foNEfCtk8kOsGpqCg" name="default" dataManager="_san18PoNEfCtk8kOsGpqCg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_san18voNEfCtk8kOsGpqCg" id="_icSkkPoNEfCtk8kOsGpqCg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san18_oNEfCtk8kOsGpqCg" label="TeamID" length="2" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san19PoNEfCtk8kOsGpqCg" label="EntryType" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san19foNEfCtk8kOsGpqCg" label="Player1_FirstName" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san19voNEfCtk8kOsGpqCg" label="Player1_LastName" length="18" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san19_oNEfCtk8kOsGpqCg" label="Player1_Country" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1-PoNEfCtk8kOsGpqCg" label="Player2_FirstName" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1-foNEfCtk8kOsGpqCg" label="Player2_LastName" length="17" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1-voNEfCtk8kOsGpqCg" label="Player2_Country" length="3" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1-_oNEfCtk8kOsGpqCg" label="TournamentName" length="15" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1_PoNEfCtk8kOsGpqCg" label="Location" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1_foNEfCtk8kOsGpqCg" label="Dates" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_san1_voNEfCtk8kOsGpqCg" label="TournamentType" length="5" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

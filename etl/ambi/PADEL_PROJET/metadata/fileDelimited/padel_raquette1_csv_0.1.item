@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_a4NGkAUaEfGsQdNwVuibEg" name="padel_raquette1_csv" dataPackage="_a4NGkQUaEfGsQdNwVuibEg" Server="Localhost 127.0.0.1" FilePath="C:/Users/PC-ThinkPad/Desktop/4eme bi/Sports/raquettes_padel.csv" Format="WINDOWS" Encoding="UTF-8" FieldSeparatorValue="&quot;;&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_a4NGkQUaEfGsQdNwVuibEg" name="default" dataManager="_a4NGkAUaEfGsQdNwVuibEg">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_a4NGkgUaEfGsQdNwVuibEg" id="_ULYpQAUaEfGsQdNwVuibEg" label="metadata">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_a4NGkwUaEfGsQdNwVuibEg" label="playerName" length="20" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_a4NGlAUaEfGsQdNwVuibEg" label="sex" length="1" talendType="id_Character" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_a4NGlQUaEfGsQdNwVuibEg" label="racket" length="76" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_a4NGlgUaEfGsQdNwVuibEg" label="price" length="14" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>

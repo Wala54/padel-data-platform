@@ -1,0 +1,65 @@
+Position;Player1;Player2;Country1;Country2;Seed;Status;Team Name
+1;COELLO, Arturo;TAPIA, Agustin;ESP;ARG;1;Active;COELLO, Arturo / TAPIA, Agustin
+2;BYE;;N/A;;;Bye;BYE
+3;CAPRA, Luciano;GONI LACABE, Aimar;AIG;ESP;;Active;CAPRA, Luciano / GONI LACABE, Aimar
+4;VALDES, Javier;GUTIERREZ, Agustín;CHI;AIG;;Active;VALDES, Javier / GUTIERREZ, Agustín
+5;ARCE SIMO, Maximiliano;LIJO, Pablo;AIG;BSP;;Active;ARCE SIMO, Maximiliano / LIJO, Pablo
+6;COLLADO LOSADA, Guillermo;HERNANDEZ ALVAREZ, Pol;BSP;ESP;;Active;COLLADO LOSADA, Guillermo / HERNANDEZ ALVAREZ, Pol
+7;BYE;;N/A;;;Bye;BYE
+8;AGUIRRE, Leonel Daniel;CHOZAS, Alex;AIG;AIG;13;Active;AGUIRRE, Leonel Daniel / CHOZAS, Alex
+9;BARAHONA, Javier;GARCIA, Javier;BSP;ESP;12;Active;BARAHONA, Javier / GARCIA, Javier
+10;BYE;;N/A;;;Bye;BYE
+11;SANCHEZ, Maximiliano;GIL, Francisco Manuel;AIG;ESP;;Active;SANCHEZ, Maximiliano / GIL, Francisco Manuel
+12;JIMENEZ CASAS, Jose;SANCHEZ BLASCO, Maximiliano;ESP;AIG;;Active;JIMENEZ CASAS, Jose / SANCHEZ BLASCO, Maximiliano
+13;RODRIGUEZ MARTINEZ, Alonso;RUBINI, Juan Ignacio;BSP;AIG;;Active;RODRIGUEZ MARTINEZ, Alonso / RUBINI, Juan Ignacio
+14;PERINO, Denis Tomas;PIOTTO ALBORNIOZ, Ignacio;IIN;AIG;;Active;PERINO, Denis Tomas / PIOTTO ALBORNIOZ, Ignacio
+15;BYE;;N/A;;;Bye;BYE
+16;GONZALEZ, Jeronimo;SANZ, Jon;BSP;BSP;6;Active;GONZALEZ, Jeronimo / SANZ, Jon
+17;TELLO, Juan;CARDONA, Pablo;ARG;BSP;8;Active;TELLO, Juan / CARDONA, Pablo
+18;BYE;;N/A;;;Bye;BYE
+19;RICO, Javier;SAGER, Ignacio;BSP;BSP;;Active;RICO, Javier / SAGER, Ignacio
+20;DEL CASTILLO, Mario;ZAPATA, Teodoro;BSP;BSP;;Active;DEL CASTILLO, Mario / ZAPATA, Teodoro
+21;CABEZATERRES, Francisco;ORTEGA, Mario;BSP;BSP;;Active;CABEZATERRES, Francisco / ORTEGA, Mario
+22;HUETE HERNANDEZ, Mario;BYE;BSP;N/A;;Active;HUETE HERNANDEZ, Mario / BYE
+23;BYE;;N/A;;;Bye;BYE
+24;GUERRERO, Francisco;LEAL, Javier;BSP;BSP;10;Active;GUERRERO, Francisco / LEAL, Javier
+25;GARCIA RODRIGO, Pablo;GARRIDO, Javier;BSP;BSP;16;Active;GARCIA RODRIGO, Pablo / GARRIDO, Javier
+26;BYE;;N/A;;;Bye;BYE
+27;GOENAGA, Enrique;HERNANDEZ QUESADA, Luis;BSP;BSP;;Active;GOENAGA, Enrique / HERNANDEZ QUESADA, Luis
+28;PATINOTIS, Aris;MOYA, Jesus;IIN;BSP;;Active;PATINOTIS, Aris / MOYA, Jesus
+29;ABBATE, Flavio;CASTAÑO SALGUERO, Manuel;IIN;BSP;;Active;ABBATE, Flavio / CASTAÑO SALGUERO, Manuel
+30;SANTIGOSA SASTRE, Daniel;SANCHEZ CHAMERO, Emilio;BSP;BSP;;Active;SANTIGOSA SASTRE, Daniel / SANCHEZ CHAMERO, Emilio
+31;BYE;;N/A;;;Bye;BYE
+32;STUPACZUK, Franco;LEBRON, Juan;AIG;BSP;3;Active;STUPACZUK, Franco / LEBRON, Juan
+33;YANGUAS, Miguel;NIETO RUIZ, Jorge;ESP;ESP;4;Active;YANGUAS, Miguel / NIETO RUIZ, Jorge
+34;BYE;;N/A;;;Bye;BYE
+35;JENSEN SIRVENT, Enzo;TORRE, Eduardo Agustin;ITA;ARG;;Active;JENSEN SIRVENT, Enzo / TORRE, Eduardo Agustin
+36;DOMINGUEZ, Facundo;MARTINEZ, Javier;ITA;ESP;;Active;DOMINGUEZ, Facundo / MARTINEZ, Javier
+37;SANS, Anton;QUILEZ, Marc;ESP;ESP;;Active;SANS, Anton / QUILEZ, Marc
+38;FERNANDEZ LANCHA, Andres;CEPERO, Alvaro;ESP;ESP;;Active;FERNANDEZ LANCHA, Andres / CEPERO, Alvaro
+39;BYE;;N/A;;;Bye;BYE
+40;DIESTRO, Jose Antonio;ESBRI, Juanlu;ESP;ESP;14;Active;DIESTRO, Jose Antonio / ESBRI, Juanlu
+41;RUIZ, Victor;RUIZ GRANADOS, Alejandro;ESP;ESP;15;Active;RUIZ, Victor / RUIZ GRANADOS, Alejandro
+42;BYE;;N/A;;;Bye;BYE
+43;MARQUES BERDONCE, Adrian;CASSETTA, Marco;ESP;ITA;;Active;MARQUES BERDONCE, Adrian / CASSETTA, Marco
+44;RUBIO, Gonzalo;RUIZ, Javier;ESP;ESP;;Active;RUBIO, Gonzalo / RUIZ, Javier
+45;BLANQUE, Bastien;BERGERON, Johan;FRA;FRA;;Active;BLANQUE, Bastien / BERGERON, Johan
+46;GUTIERREZ, Carlos Daniel;ALFONSO, Gonzalo Gabriel;ARG;ARG;;Active;GUTIERREZ, Carlos Daniel / ALFONSO, Gonzalo Gabriel
+47;BYE;;N/A;;;Bye;BYE
+48;DI NENNO, Martin;ROMAN AUGSBURGUER, Leandro;ARG;ARG;7;Active;DI NENNO, Martin / ROMAN AUGSBURGUER, Leandro
+49;BERGAMINI, Lucas;NAVARRO, Francisco;BRA;ESP;5;Active;BERGAMINI, Lucas / NAVARRO, Francisco
+50;BYE;;N/A;;;Bye;BYE
+51;BORONAD, Yoan;FONTENY, Timeo;FRA;FRA;;Active;BORONAD, Yoan / FONTENY, Timeo
+52;VILARIÑO GESTOSO, Ignacio;ORIA, Salvador;ESP;ESP;;Active;VILARIÑO GESTOSO, Ignacio / ORIA, Salvador
+53;GARCIA GARCIA, Diego;GONZALEZ, Jose Luis;ESP;ESP;;Active;GARCIA GARCIA, Diego / GONZALEZ, Jose Luis
+54;MONTIEL CARUSO, Alvaro;CRUZ BELLUATI, Juan;ITA;ARG;;Active;MONTIEL CARUSO, Alvaro / CRUZ BELLUATI, Juan
+55;BYE;;N/A;;;Bye;BYE
+56;ALONSO, Eduardo;BAUTISTA, Jairo;ESP;ESP;9;Active;ALONSO, Eduardo / BAUTISTA, Jairo
+57;JOFRE, Inigo;ARROYO, Alejandro;UAE;ESP;11;Active;JOFRE, Inigo / ARROYO, Alejandro
+58;BYE;;N/A;;;Bye;BYE
+59;FORCIN, Maxime;TISON, Benjamin;FRA;FRA;;Active;FORCIN, Maxime / TISON, Benjamin
+60;GALA SANCHEZ, David;CAMPAGNOLO, Lucas;ESP;BRA;;Active;GALA SANCHEZ, David / CAMPAGNOLO, Lucas
+61;DEUS, Miguel;DEUS, Nuno;POR;POR;;Active;DEUS, Miguel / DEUS, Nuno
+62;FERNANDEZ, Antonio;MOYANO, Ramiro;ESP;ARG;;Active;FERNANDEZ, Antonio / MOYANO, Ramiro
+63;BYE;;N/A;;;Bye;BYE
+64;GALAN, Alejandro;CHINGOTTO, Federico;ESP;ARG;2;Active;GALAN, Alejandro / CHINGOTTO, Federico

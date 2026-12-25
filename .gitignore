@@ -1,0 +1,28 @@
+demo/
+*.mp4
+*.zip
+__pycache__/
+venv/
+.venv/
+.env
+mlruns/
+mlflow.db
+uploads/
+outputs/
+build/
+.dart_tool/
+data_player.csv
+etl/*.sql
+etl/*.back
+etl/*.backup
+etl/*.talend_padel
+etl/ambi/PADEL_PROJET/metadata/connections/
+docs/Padel business intlligence.pdf
+desktop.ini
+etl/*.sql
+etl/*.back
+etl/*.backup
+etl/*.talend_padel
+etl/ambi/PADEL_PROJET/metadata/connections/
+docs/Padel business intlligence.pdf
+desktop.ini

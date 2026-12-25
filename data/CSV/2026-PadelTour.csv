@@ -1,0 +1,29 @@
+StartDate;EndDate;Event;Category;Country/Region;StartMonth;EndMonth;Year
+2026-02-09;2026-02-14;Riyadh Season;P1;Saudi Arabia;February;February;2026
+2026-03-02;2026-03-08;Gijón;P2;Spain;March;March;2026
+2026-03-16;2026-03-22;Cancún;P2;Mexico;March;March;2026
+2026-03-23;2026-03-29;Miami;P1;USA;March;March;2026
+2026-04-06;2026-04-11;Qatar Major;MAJOR;Qatar;April;April;2026
+2026-04-13;2026-04-18;NewGiza;P2;Egypt;April;April;2026
+2026-04-20;2026-04-26;Brussels;P2;Belgium;April;April;2026
+2026-05-11;2026-05-17;Buenos Aires;P1;Argentina;May;May;2026
+2026-05-18;2026-05-24;Asunción;P2;Paraguay;May;May;2026
+2026-06-01;2026-06-07;Italy Major;MAJOR;Italy;June;June;2026
+2026-06-08;2026-06-14;Valencia;P1;Spain;June;June;2026
+2026-06-22;2026-06-28;Valladolid;P2;Spain;June;June;2026
+2026-06-29;2026-07-05;Bordeaux;P2;France;June;July;2026
+2026-07-13;2026-07-19;Málaga;P1;Spain;July;July;2026
+2026-07-27;2026-08-02;Pretoria;P2;South Africa;July;August;2026
+2026-08-03;2026-08-09;London;P1;United Kingdom;August;August;2026
+2026-08-24;2026-08-30;Mediterranean Games;EVENT;—;August;August;2026
+2026-08-31;2026-09-06;Madrid;P1;Spain;August;September;2026
+2026-09-07;2026-09-13;Paris Major;MAJOR;France;September;September;2026
+2026-09-14;2026-09-20;Europe (TBC);P2;EU (TBC);September;September;2026
+2026-09-28;2026-10-04;Rotterdam;P2;Netherlands;September;October;2026
+2026-10-05;2026-10-11;Germany;P2;Germany;October;October;2026
+2026-10-12;2026-10-18;Milano;P1;Italy;October;October;2026
+2026-10-26;2026-10-31;Kuwait;P1;Kuwait;October;October;2026
+2026-11-01;2026-11-07;FIP World Cup;FIP;—;November;November;2026
+2026-11-09;2026-11-15;Dubai;P1;United Arab Emirates;November;November;2026
+2026-11-23;2026-11-29;Mexico Major;MAJOR;Mexico;November;November;2026
+2026-12-07;2026-12-13;Barcelona Finals;FINALS;Spain;December;December;2026

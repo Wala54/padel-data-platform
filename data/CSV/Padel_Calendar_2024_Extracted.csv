@@ -1,0 +1,25 @@
+ID;Tournament;Type;City;Country;Dates;Month;Season
+1;RIYADH SEASON P1;P1;Riyadh;Saudi Arabia;26 FEB-02 MAR;February;Winter
+2;QATAR MAJOR;MAJOR;Doha;Qatar;03-08 MAR;March;Spring
+3;ACAPULCO P1;P1;Acapulco;Mexico;19-24 MAR;March;Spring
+4;PUERTO CABELLO P2;P2;Puerto Cabello;Venezuela;26-31 MAR;March;Spring
+5;BRUSSELS P2;P2;Brussels;Belgium;23-28 APR;April;Spring
+6;SEVILLA P2;P2;Seville;Spain;30 APR-05 MAY;April;Spring
+7;ASUNCION P2;P2;Asuncion;Paraguay;14-19 MAY;May;Spring
+8;MAR DEL PLATA P1;P1;Mar del Plata;Argentina;20-26 MAY;May;Spring
+9;SANTIAGO P1;P1;Santiago;Chile;28 MAY-03 JUN;May;Spring
+10;BORDEAUX P2;P2;Bordeaux;France;11-16 JUN;June;Summer
+11;ITALY MAJOR;MAJOR;Rome;Italy;17-23 JUN;June;Summer
+12;GENOVA P2;P2;Genoa;Italy;02-07 JUL;July;Summer
+13;MALAGA P1;P1;Malaga;Spain;08-14 JUL;July;Summer
+14;FINLAND P2;P2;Helsinki;Finland;29 JUL-04 AUG;July;Summer
+15;MADRID P1;P1;Madrid;Spain;02-08 SEP;September;Autumn
+16;ROTTERDAM P1;P1;Rotterdam;Netherlands;10-15 SEP;September;Autumn
+17;VALLADOLID P2;P2;Valladolid;Spain;17-22 SEP;September;Autumn
+18;PARIS MAJOR;MAJOR;Paris;France;30 SEP-06 OCT;September;Autumn
+19;NEWGIZA P2;P2;New Giza;Egypt;21-26 OCT;October;Autumn
+20;DUBAI P1;P1;Dubai;UAE;04-10 NOV;November;Autumn
+21;KUWAIT CITY P1;P1;Kuwait City;Kuwait;11-17 NOV;November;Autumn
+22;MEXICO MAJOR;MAJOR;Mexico City;Mexico;25 NOV-01 DEC;November;Autumn
+23;MILANO P1;P1;Milan;Italy;02-08 DEC;December;Winter
+24;TOUR FINALS BARCELONA;FINALS;Barcelona;Spain;19-22 DEC;December;Winter

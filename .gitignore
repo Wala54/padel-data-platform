@@ -26,3 +26,5 @@ etl/*.talend_padel
 etl/ambi/PADEL_PROJET/metadata/connections/
 docs/Padel business intlligence.pdf
 desktop.ini
+etl/talend/metadata/connections/
+etl/talend/metadata/connections/
